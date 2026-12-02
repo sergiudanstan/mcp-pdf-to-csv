@@ -2,7 +2,7 @@
 # Python 3.11+
 
 # MCP Framework
-fastmcp>=4.2.4
+fastmcp>=4.2.6
 
 # PDF Processing
 pdfplumber>=0.11.11
